@@ -1,11 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
     <title>Calculate Payroll</title>
 </head>
+
 <body>
     <div class="title">
         <span id="title"> Calculate Payroll</span>
@@ -31,14 +35,16 @@
         </div>
     </div>
     <div class="payroll-container">
+        <ul class="payroll-header">
+            <li>
+                <h1 class="title2">Payroll</h1>
+            </li>
+        </ul>
         <div class="payroll-container-left">
             <ul>
-            <li>
-                <h1>Payroll</h1>
-                </li>
                 <li>
                     <label for="lbl-id">Identification</label>
-                    <input type="text" id="input-id" required>
+                    <input type="number" id="input-id" required>
                 </li>
                 <li>
                     <label for="lbl-job">Job</label>
@@ -48,13 +54,10 @@
                         <option value="graphic Designer">Graphic Designer</option>
                         <option value="electricist">Electricist</option>
                         <option value="account">Account</option>
-                        <option value="administrator">Administrator</option> 
+                        <option value="administrator">Administrator</option>
                     </select>
                 </li>
-                <li>
-                    <label for="lbl-price-day">Price per day: </label>
-                </li>
-                </ul>
+            </ul>
         </div>
         <div class="payroll-container-right">
             <ul>
@@ -63,23 +66,46 @@
                     <input type="number" id="input-days" required>
                 </li>
                 <li>
-                    <label for="lbl-genre">Genre</label>
-                    <select name="slct-genre" id="genre">
+                    <label for="lbl-genre">Gender</label>
+                    <select name="slct-gender" id="gender">
                         <option value="male">Male</option>
                         <option value="famale">Famale</option>
                     </select>
                 </li>
-                <div class="button-calculate">
-                    <button type="button" id="btn-calculate-payroll">Calculate Payroll</button>
-                </div>
-                <div class="button-exit">
-                    <button type="button" id="btn-exit">Exit Application</button>
-                </div>
-                    
+
+
             </ul>
+        </div>
+        <div class="payroll-buttons">
+            <div class="button-calculate">
+                <button type="button" id="btn-calculate-payroll">Calculate Payroll</button>
+            </div>
+            <div class="button-exit">
+                <button type="button" id="btn-exit">Exit Application</button>
+            </div>
+        </div>
+    </div>
+    <div class="payroll-results">
+        <ul>
+            <li>
+                <p>
+                    Mr./Ms. -<span class="data-field" id="res-name"></span>-, identified with national ID number 
+                    -<span class="data-field" id="res-id"></span>-, gender -<span class="data-field" id="res-gender"></span>-, 
+                    is currently employed as -<span class="data-field" id="res-job"></span>-.
+                </p>
+                <p>
+                    With a daily salary rate of -<span class="data-field" id="res-price"></span>-, 
+                    during the current month, they worked -<span class="data-field" id="res-days"></span>- days, 
+                    for a total earned amount of -<span class="data-field" id="res-total"></span>-.
+                </p>
+            </li>
+        </ul>
+        <div class="button-back">
+                <button type="button" id="btn-back">Come back</button>
         </div>
     </div>
 
     <script src="app.js"></script>
 </body>
+
 </html>

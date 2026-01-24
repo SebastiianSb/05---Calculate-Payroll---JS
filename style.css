@@ -1,45 +1,49 @@
 :root {
-    --primary-color: #f06a35;
-    --primary-hover: rgb(224, 17, 17);
-    --bg-gradient: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
-    --card-bg: #ffffff;
-    --text-main: #1e293b;
-    --text-muted: #64748b;
-    --input-border: #cbd5e1;
-    --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.582), 0 8px 10px -6px rgba(0, 0, 0, 0.541);
-}
-.title {
-    margin-bottom: 40px;
-    text-align: center;
-    font-size: 2.5rem;
-    font-weight: 800;
-    color: var(--primary-color);
-    letter-spacing: -0.025em;
-    position: relative;
+  --primary-color: #f06a35;
+  --primary-hover: rgb(224, 17, 17);
+  --bg-gradient: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  --card-bg: #ffffff;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --input-border: #cbd5e1;
+  --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.582), 0 8px 10px -6px rgba(0, 0, 0, 0.541);
 }
 
-#title::after{
-    content: '';
-    display: block;
-    width: 60%;
-    height: 4px;
-    background: var(--primary-color);
-    margin: 8px auto 0;
-    border-radius: 2px;
-    opacity: 0.3;
+.title {
+  margin-bottom: 40px;
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--primary-color);
+  letter-spacing: -0.025em;
+  position: relative;
+}
+
+#title::after {
+  content: '';
+  display: block;
+  width: 60%;
+  height: 4px;
+  background: var(--primary-color);
+  margin: 8px auto 0;
+  border-radius: 2px;
+  opacity: 0.3;
 }
 
 body {
-    font-family:'Times New Roman', Times, serif;
-    background: var(--bg-gradient);
-    color: var(--text-main);
-    min-height: 100vh;
-    flex-direction: column;
-    align-items: center;
-    padding: 40px 20px;
+  font-family: 'Times New Roman', Times, serif;
+  background: var(--bg-gradient);
+  color: var(--text-main);
+  min-height: 100vh;
+  margin: 0;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
 }
 
-.container{
+
+.container {
   max-width: 450px;
   margin: 5vh auto 0;
   padding: 24px;
@@ -49,13 +53,13 @@ body {
   box-shadow: 0 10px 30px rgba(224, 17, 17, 0.281);
 }
 
-.payroll-container {
+.payroll-container, .payroll-results {
   display: flex;
-  flex-wrap: wrap; 
+  flex-wrap: wrap;
   gap: 30px;
   align-items: flex-start;
   max-width: 920px;
-  width: 90%;      
+  width: 90%;
   margin: 5vh auto;
   padding: 24px;
   border-radius: 12px;
@@ -64,16 +68,16 @@ body {
   box-shadow: 0 10px 30px rgba(224, 17, 17, 0.281);
 }
 
-.payroll-container-left, .payroll-container-right{
+.payroll-container-left,
+.payroll-container-right {
+  margin-top: 0;
   flex: 1;
   display: flex;
   flex-direction: column;
 }
-.payroll-container-right {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  margin-top: 0; 
+
+.payroll-container, .payroll-results{
+  display: none;
 }
 
 ul {
@@ -86,11 +90,11 @@ ul {
 }
 
 li {
-    margin-bottom: 20px;
+  margin-bottom: 20px;
 }
 
 li:last-child {
-    margin-bottom: 0;
+  margin-bottom: 0;
 }
 
 label {
@@ -102,10 +106,10 @@ label {
 }
 
 h1 {
-    display: block;
-    font-weight: 600;
-    margin-bottom: 6px;
-    color: var(--primary-color);
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--primary-color);
 }
 
 input {
@@ -129,10 +133,11 @@ button {
   background: var(--primary-color);
   color: #ffffff;
   font-weight: 600;
-  cursor:pointer;
+  cursor: pointer;
   transition: background 0.2s ease, transform 0.05s ease;
 }
-select{
+
+select {
   padding: 10px 0.1px;
   font-size: 1rem;
   color: var(--text-main);
@@ -154,7 +159,7 @@ input:focus {
 }
 
 button:hover {
-  background:var(--primary-hover);
+  background: var(--primary-hover);
 }
 
 button:active {
@@ -162,19 +167,34 @@ button:active {
 }
 
 
+
+.payroll-header {
+  width: 100%;
+  text-align: center;
+}
+
+
+.payroll-buttons {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
 @media (max-width: 768px) {
   .payroll-container {
-    flex-direction: column; 
+    flex-direction: column;
     width: 95%;
     padding: 15px;
   }
 
-  .payroll-container-left, 
+  .payroll-container-left,
   .payroll-container-right {
-    width: 100%; /
+    width: 100%;/
   }
 
   .title {
-    font-size: 1.8rem; 
+    font-size: 1.8rem;
   }
 }
