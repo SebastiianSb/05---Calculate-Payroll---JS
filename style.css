@@ -30,7 +30,7 @@
 }
 
 body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-family:'Times New Roman', Times, serif;
     background: var(--bg-gradient);
     color: var(--text-main);
     min-height: 100vh;
@@ -39,9 +39,9 @@ body {
     padding: 40px 20px;
 }
 
-.container {
-  max-width: 420px;
-  margin: 10vh auto 0;
+.container{
+  max-width: 450px;
+  margin: 5vh auto 0;
   padding: 24px;
   border-radius: 12px;
   background: #ffffff;
@@ -49,7 +49,31 @@ body {
   box-shadow: 0 10px 30px rgba(224, 17, 17, 0.281);
 }
 
-.container .login ul {
+.payroll-container {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  max-width: 920px;
+  margin: 5vh auto 0;
+  padding: 24px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #eaeaea;
+  box-shadow: 0 10px 30px rgba(224, 17, 17, 0.281);
+
+}
+
+.payroll-container-left, .payroll-container-right{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.payroll-container-right{
+  margin-top: 100px;
+}
+
+ul {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -58,7 +82,15 @@ body {
   gap: 14px;
 }
 
-.container label {
+li {
+    margin-bottom: 20px;
+}
+
+li:last-child {
+    margin-bottom: 0;
+}
+
+label {
   display: block;
   font-weight: 600;
   margin-bottom: 6px;
@@ -66,14 +98,14 @@ body {
 
 }
 
-.container h1 {
+h1 {
     display: block;
     font-weight: 600;
     margin-bottom: 6px;
     color: var(--primary-color);
 }
 
-.container input {
+input {
   width: 100%;
   padding: 10px 0.1px;
   font-size: 1rem;
@@ -83,20 +115,11 @@ body {
   transition: all 0.2s ease;
   outline: none;
   color: var(--text-main);
+  padding: 10px 5px;
 }
 
-.container input:focus {
-  border-color: var(--primary-color);
-  box-shadow: 0 0 0 3px rgba(231, 133, 20, 0.15);
-}
-
-.container .button {
-  display: flex;
-  justify-content: flex-end;
-  margin-top: 4px;
-}
-
-.container .button button {
+button {
+  width: 100%;
   padding: 10px 16px;
   border: none;
   border-radius: 8px;
@@ -106,17 +129,38 @@ body {
   cursor:pointer;
   transition: background 0.2s ease, transform 0.05s ease;
 }
+select{
+  padding: 10px 0.1px;
+  font-size: 1rem;
+  color: var(--text-main);
+  border-radius: 4px;
+  border: 1px solid var(--input-border);
+  cursor: pointer;
+  background-color: white;
+  border: none;
+}
 
-.container .button button:hover {
+
+input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(231, 133, 20, 0.15);
+}
+
+.button {
+  margin-top: 4px;
+}
+
+button:hover {
   background:var(--primary-hover);
 }
 
-.container .button button:active {
+button:active {
   transform: translateY(1px);
 }
 
+
 @media (max-width: 480px) {
-  .container {
+  .container, .payroll-container, .payroll-container-left, .payroll-container-right{
     margin: 6vh 16px 0;
     padding: 16px;  }
 }

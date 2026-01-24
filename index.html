@@ -14,7 +14,7 @@
         <div class="login">
             <ul>
                 <li>
-                    <label for="login">Login</label>
+                    <h1 for="login">Login</h1>
                 </li>
                 <li>
                     <label for="name">Name </label>
@@ -27,6 +27,55 @@
                 <div class="button">
                     <button type="button" id="btn-login">Login</button>
                 </div>
+            </ul>
+        </div>
+    </div>
+    <div class="payroll-container">
+        <div class="payroll-container-left">
+            <ul>
+            <li>
+                <h1>Payroll</h1>
+                </li>
+                <li>
+                    <label for="lbl-id">Identification</label>
+                    <input type="text" id="input-id" required>
+                </li>
+                <li>
+                    <label for="lbl-job">Job</label>
+                    <select name="slct-job" id="job">
+                        <option value="developer">Developer</option>
+                        <option value="architetc">Architetc</option>
+                        <option value="graphic Designer">Graphic Designer</option>
+                        <option value="electricist">Electricist</option>
+                        <option value="account">Account</option>
+                        <option value="administrator">Administrator</option> 
+                    </select>
+                </li>
+                <li>
+                    <label for="lbl-price-day">Price per day: </label>
+                </li>
+                </ul>
+        </div>
+        <div class="payroll-container-right">
+            <ul>
+                <li>
+                    <label for="lbl-days-worked">Days worked</label>
+                    <input type="number" id="input-days" required>
+                </li>
+                <li>
+                    <label for="lbl-genre">Genre</label>
+                    <select name="slct-genre" id="genre">
+                        <option value="male">Male</option>
+                        <option value="famale">Famale</option>
+                    </select>
+                </li>
+                <div class="button-calculate">
+                    <button type="button" id="btn-calculate-payroll">Calculate Payroll</button>
+                </div>
+                <div class="button-exit">
+                    <button type="button" id="btn-exit">Exit Application</button>
+                </div>
+                    
             </ul>
         </div>
     </div>
