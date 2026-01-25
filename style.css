@@ -76,6 +76,10 @@ body {
   flex-direction: column;
 }
 
+.payroll-results{
+  color: var(--text-main);
+  font-weight: 600;
+}
 .payroll-container, .payroll-results{
   display: none;
 }
